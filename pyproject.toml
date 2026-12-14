@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arefn-research"
+version = "0.1.0rc2"
+description = "ARefN independent official PatchTST release candidate"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy==1.24.4", "torch==2.8.0"]
+
+[project.scripts]
+arefn-run = "arefn.runner:main"
+arefn-data = "arefn.dataset_tools:main"
+arefn-ablation = "arefn.experiments.run:main"
+arefn-reproduction-test = "arefn.reproduction:main"
+
+[tool.setuptools.packages.find]
+include = ["arefn*", "baselines*", "scripts.fdam_new_benchmark*", "experiments_records.fdam_scale_only_exploratory_v1*"]

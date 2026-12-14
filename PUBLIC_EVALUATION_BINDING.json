@@ -1,0 +1,8 @@
+{
+  "contract": "AREFN_OFFICIAL_PATCHTST_EVALUATION_V1",
+  "files": {
+    "arefn/reproduction.py": "71c4a95c21c1bc3a6946d80dbf0809c9829f5f2b50e76703d28a218e9280a1f9",
+    "pyproject.toml": "f2a15214d2040282fc1728b69b82a4cc3b3f0bca261583517a8210ab741e365a",
+    "requirements.txt": "8895e43c04e5b065087b4aa3d5350c58c275d0802e0bddd5bf36755c4178a16e"
+  }
+}

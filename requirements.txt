@@ -1,0 +1,5 @@
+# Tested in the existing apt-main environment with CPython 3.9.23.
+# Install the Torch 2.8.0 build appropriate to the target CPU or CUDA runtime.
+# The original audited CUDA build was 2.8.0+cu128.
+numpy==1.24.4
+torch==2.8.0

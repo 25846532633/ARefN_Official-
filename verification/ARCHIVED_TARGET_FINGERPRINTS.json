@@ -1,0 +1,42 @@
+{
+  "archived_report_path": "research_notes/fdam_temporal_gate_statistical_analysis_20261128/CANONICAL_TARGET_FINGERPRINTS.json",
+  "archived_report_sha256": "09da56b69351e1ab2f4bd104d203c450290af6eaad268e69b945c34fe7009d31",
+  "algorithm": "SHA256 of concatenated little-endian float32 targets [origin,H,C], increasing Test origins; no model",
+  "datasets": {
+    "ETTh1": {
+      "horizon": 720,
+      "target_sha256": "839eb0947a2f4974ff18116925c5ff8ea9f11198130a870c85acc97d5f37828c",
+      "origins": 2161
+    },
+    "ETTm1": {
+      "horizon": 720,
+      "target_sha256": "4e9c9652206d03f93211525e2cb9baa537158fa1f53ff45fc5416cb4655e27e7",
+      "origins": 10801
+    },
+    "Exchange": {
+      "horizon": 192,
+      "target_sha256": "fc4f083eaad367f6ae24a7d8adaedd35066b36a375d1883538493d704dc1523c",
+      "origins": 1326
+    },
+    "Weather": {
+      "horizon": 720,
+      "target_sha256": "4bce3870491375c36ff8548459c062441a3620f842465bc48974b4a6f65cd62e",
+      "origins": 9820
+    },
+    "AED": {
+      "horizon": 336,
+      "target_sha256": "d6fa827d6c982526ccf5b3afff54822ed90ec9afda5a9b798bba1ffb1d785611",
+      "origins": 45813
+    },
+    "KDD18": {
+      "horizon": 168,
+      "target_sha256": "9d2d5e6b84e02d05d8149cd56fa3c3f7eed5639860e6dd3286985b3a574d7659",
+      "origins": 1733
+    },
+    "Oikolab": {
+      "horizon": 168,
+      "target_sha256": "22ef07074b4726b00d641fd76cf445d9fcc7370b85bc7e042ae515b676fe28da",
+      "origins": 19845
+    }
+  }
+}

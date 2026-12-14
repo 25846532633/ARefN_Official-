@@ -1,0 +1,20 @@
+{
+  "contract": "AREFN_OFFICIAL_PATCHTST_ABLATIONS_V1",
+  "core_source_binding_sha256": "3d33a5ccadc39c1d66f82fc2248895e4608ffb82ee75b850bd1477e43db5c453",
+  "files": {
+    "arefn/experiments/ABLATION_CELLS.json": "d9420b92fff1395149bb7cc13f609c95461567071e94d3df7fb7b1518dd51dd3",
+    "arefn/experiments/MECHANISM_CONTRACTS.json": "f2a6801e9ce19afddb0ea557fd1484fc290b555ccd5aa3d1274856514f2f6329",
+    "arefn/experiments/PAIRED_ARCHIVE.json": "9378819951bf0df33de6195c379a96d49e986892a1cd78b7f7b5a05640439d1f",
+    "arefn/experiments/__init__.py": "b6b52214a4a916799f23f4f959e39a51c23ac132d60ff8d10587194a96bb9d52",
+    "arefn/experiments/bootstrap_math.py": "de4a01c3115152f1736233c5f15af7aac85f823f8d8853d7ed3b37a63cdb0894",
+    "arefn/experiments/contracts.py": "6cf95f7fd6a17feaeecb68c7d06d93d2d875dfad82437ea582948b2155aea29a",
+    "arefn/experiments/frequency_math.py": "bb5c6692929cf544323ee58c544cf1224b0d997a31bde6fedc0716ded59d8bf1",
+    "arefn/experiments/models.py": "ab435d4adf8d940bec1f67b0b4a4fc5c0364777bc9e8a58d1f81434740188613",
+    "arefn/experiments/offline.py": "8a3fa92644e0edcb1b5fc87a6f9f47ec6895696adcca341041289827c6d4d604",
+    "arefn/experiments/p1_math.py": "bb299338a735eec374fd344ce485001d263918db11c008ad2805cbbf68355b21",
+    "arefn/experiments/p2_math.py": "6ead627b82a843bbf6e19acfea2562ebc88adb0c0e439d8fb0347f92916fc372",
+    "arefn/experiments/paired.py": "08bc769f724d2bc586d1068aa07be8a7358bfad10a104ab52ea89a000a974ddd",
+    "arefn/experiments/replay.py": "2630a34c50727c02b032c0a832d21e7a1ed681c017474c540f1f25de259937f5",
+    "arefn/experiments/run.py": "ed7f769002c0a6eded1628da2d595181182d6a1b3e3b26afab2aa06fda447c0f"
+  }
+}

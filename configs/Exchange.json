@@ -1,0 +1,141 @@
+{
+  "data": {
+    "channels": 8,
+    "data_path": "datasets/ExchangeRate/data.dat",
+    "data_sha256": "0560a7d20d5bfd17a7c45c350230632d496855f8b606674b292653fb6af4c1d9",
+    "desc_path": "datasets/ExchangeRate/desc.json",
+    "desc_sha256": "9cdb597b88945d1ad6fc2a9e1aed0f64df417ddb142672cf3176acbcb75b0b46",
+    "family": "legacy",
+    "total": 7588,
+    "train_end": 5313,
+    "val_end": 6071
+  },
+  "dataset": "Exchange",
+  "horizon": 192,
+  "lookback": 336,
+  "model": "V3_LOW_SHARED_PATCHTST",
+  "native_dataset": "ExchangeRate",
+  "optimizer_protocol": {
+    "recipe_id": "FDAM_STAGEB_RECIPE_V1",
+    "recipe_status": "FROZEN",
+    "source_recipe": "G100_R20_P10",
+    "training_recipes": {
+      "FDAM": {
+        "G": 0.0001,
+        "P": 1.0,
+        "R": 2.0,
+        "batch_size": 64,
+        "drop_last": false,
+        "early_stopping": false,
+        "gradient_clip_max_norm": 5.0,
+        "loss": "MSE_on_Train_fitted_standardized_targets",
+        "max_epochs": 50,
+        "optimizer": "Adam",
+        "parameter_groups": {
+          "gate": {
+            "lr": 0.0001,
+            "lr_formula": "G",
+            "module_prefix": "gate."
+          },
+          "patchtst": {
+            "lr": 0.0001,
+            "lr_formula": "G*P",
+            "module_prefix": "patchtst."
+          },
+          "remaining": {
+            "lr": 0.0001,
+            "lr_formula": "G",
+            "module_prefix": "all_remaining_trainable"
+          },
+          "residual": {
+            "lr": 0.0002,
+            "lr_formula": "G*R",
+            "module_prefix": "residual_branch."
+          }
+        },
+        "provenance": [
+          "USER_DECISION_2026-10-10:G100_R20_P10",
+          "experiments_records/fdam_v2_low_input_comparison/v3_stage2d_full_factorial_dataset_specific_singlegpu_v1_20261004/protocol/STAGE2D_PROTOCOL.json",
+          "experiments_records/fdam_v2_low_input_comparison/v3_stage2d_full_factorial_dataset_specific_singlegpu_v1_20261004/code/parameter_groups.py",
+          "experiments_records/fdam_v2_low_input_comparison/optimization_bs_lr_sweep_v1_20260926/code/run_cell.py"
+        ],
+        "recipe_id": "FDAM_STAGEB_RECIPE_V1",
+        "scheduler": "MultiStepLR",
+        "scheduler_gamma": 0.5,
+        "scheduler_milestones": [
+          1,
+          25
+        ],
+        "scheduler_step_timing": "after_validation_each_epoch",
+        "seed": 42,
+        "source_recipe": "G100_R20_P10",
+        "train_shuffle": true,
+        "validation_selection": "MINIMUM_GLOBAL_ELEMENTWISE_VALIDATION_MSE",
+        "validation_shuffle": false,
+        "weight_decay": 0.0001
+      },
+      "PatchTST": {
+        "batch_size": 64,
+        "drop_last": false,
+        "early_stopping": false,
+        "gradient_clip_max_norm": 5.0,
+        "learning_rate": 0.0003,
+        "loss": "MSE_on_Train_fitted_standardized_targets",
+        "max_epochs": 50,
+        "optimizer": "Adam",
+        "provenance": [
+          "experiments_records/final_evaluation/runtime/FINAL_TRAINING_RECIPE_REGISTRY.json:PATCHTST_CANONICAL_V1",
+          "scripts/fdam_new_benchmark/stage_b/runner.py:minimum_global_validation_mse_checkpoint_loop"
+        ],
+        "recipe_id": "PATCHTST_CANONICAL_V1",
+        "scheduler": "MultiStepLR",
+        "scheduler_gamma": 0.5,
+        "scheduler_milestones": [
+          1,
+          25
+        ],
+        "scheduler_step_timing": "after_validation_each_epoch",
+        "seed": 42,
+        "train_shuffle": true,
+        "validation_selection": "MINIMUM_GLOBAL_ELEMENTWISE_VALIDATION_MSE",
+        "validation_shuffle": false,
+        "weight_decay": 0.0001
+      }
+    }
+  },
+  "parameter_count": 1502433,
+  "recipe_id": "FAS1_SHARED_FDAM50_V1",
+  "seed_cell_ids": {
+    "42": "FDAM_FORMAL:ExchangeRate:L336:H192:S42",
+    "123": "FDAM_FORMAL:ExchangeRate:L336:H192:S123",
+    "999": "FDAM_FORMAL:ExchangeRate:L336:H192:S999"
+  },
+  "seeds": [
+    42,
+    123,
+    999
+  ],
+  "source_evidence": {
+    "research_notes/fdam_exchange_h192_formal_20261118/DATA_BINDING.json": "a10bfcc73266622a521406a9dc6839916d02360c128ca12090d65751e244a25c",
+    "research_notes/fdam_exchange_h192_formal_20261118/PROTOCOL.json": "27c2f4cd75af44856849d9bd5dfa3adce7b0b14b5c97359a2442221c0de969ea",
+    "research_notes/fdam_exchange_h192_formal_20261118/configs/S123.json": "b764a8b072b7f37ebb138cb0c10c29e2454884a97b654ff55d0286d30547e2f7",
+    "research_notes/fdam_exchange_h192_formal_20261118/configs/S42.json": "3f4af4f11e7d835b0a31062169e3466f7539f3efa8b449fc1d33ba840973eb52",
+    "research_notes/fdam_exchange_h192_formal_20261118/configs/S999.json": "923d9f935b261e86c47c20baff23811a71f9532b3f25452f171f89cbc8e9b2ad"
+  },
+  "training": {
+    "amp": false,
+    "backend": {
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": false,
+      "matmul_allow_tf32": false
+    },
+    "batch_size": 64,
+    "clip": 5.0,
+    "drop_last": false,
+    "epochs": 50,
+    "num_workers": 0,
+    "rng_policy": "advancing_global",
+    "validation_selection": "first_strict_minimum_global_elementwise_mse"
+  }
+}

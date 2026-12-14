@@ -1,0 +1,17 @@
+{
+    "shape": [
+        7588,
+        8,
+        5
+    ],
+    "regular_settings": {
+        "TRAIN_VAL_TEST_RATIO": [
+            0.7,
+            0.1,
+            0.2
+        ],
+        "NORM_EACH_CHANNEL": true,
+        "RESCALE": false,
+        "NULL_VAL": NaN
+    }
+}

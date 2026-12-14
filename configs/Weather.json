@@ -1,0 +1,139 @@
+{
+  "data": {
+    "channels": 21,
+    "data_path": "datasets/Weather/data.dat",
+    "data_sha256": "47e909a5b898edaf46c0aeae36d30b1a7eb2eaf64b3973a78b29cb3911cd4c55",
+    "desc_path": "datasets/Weather/desc.json",
+    "desc_sha256": "21cecd2152c1e1c6c1660374f68e64602b8697b59090cd15b2942645c1184285",
+    "family": "legacy",
+    "total": 52696,
+    "train_end": 36888,
+    "val_end": 42157
+  },
+  "dataset": "Weather",
+  "horizon": 720,
+  "lookback": 336,
+  "model": "V3_LOW_SHARED_PATCHTST",
+  "native_dataset": "Weather",
+  "optimizer_protocol": {
+    "recipe_id": "FDAM_STAGEB_RECIPE_V1",
+    "recipe_status": "FROZEN",
+    "source_recipe": "G100_R20_P10",
+    "training_recipes": {
+      "FDAM": {
+        "G": 0.0001,
+        "P": 1.0,
+        "R": 2.0,
+        "batch_size": 64,
+        "drop_last": false,
+        "early_stopping": false,
+        "gradient_clip_max_norm": 5.0,
+        "loss": "MSE_on_Train_fitted_standardized_targets",
+        "max_epochs": 50,
+        "optimizer": "Adam",
+        "parameter_groups": {
+          "gate": {
+            "lr": 0.0001,
+            "lr_formula": "G",
+            "module_prefix": "gate."
+          },
+          "patchtst": {
+            "lr": 0.0001,
+            "lr_formula": "G*P",
+            "module_prefix": "patchtst."
+          },
+          "remaining": {
+            "lr": 0.0001,
+            "lr_formula": "G",
+            "module_prefix": "all_remaining_trainable"
+          },
+          "residual": {
+            "lr": 0.0002,
+            "lr_formula": "G*R",
+            "module_prefix": "residual_branch."
+          }
+        },
+        "provenance": [
+          "USER_DECISION_2026-10-10:G100_R20_P10",
+          "experiments_records/fdam_v2_low_input_comparison/v3_stage2d_full_factorial_dataset_specific_singlegpu_v1_20261004/protocol/STAGE2D_PROTOCOL.json",
+          "experiments_records/fdam_v2_low_input_comparison/v3_stage2d_full_factorial_dataset_specific_singlegpu_v1_20261004/code/parameter_groups.py",
+          "experiments_records/fdam_v2_low_input_comparison/optimization_bs_lr_sweep_v1_20260926/code/run_cell.py"
+        ],
+        "recipe_id": "FDAM_STAGEB_RECIPE_V1",
+        "scheduler": "MultiStepLR",
+        "scheduler_gamma": 0.5,
+        "scheduler_milestones": [
+          1,
+          25
+        ],
+        "scheduler_step_timing": "after_validation_each_epoch",
+        "seed": 42,
+        "source_recipe": "G100_R20_P10",
+        "train_shuffle": true,
+        "validation_selection": "MINIMUM_GLOBAL_ELEMENTWISE_VALIDATION_MSE",
+        "validation_shuffle": false,
+        "weight_decay": 0.0001
+      },
+      "PatchTST": {
+        "batch_size": 64,
+        "drop_last": false,
+        "early_stopping": false,
+        "gradient_clip_max_norm": 5.0,
+        "learning_rate": 0.0003,
+        "loss": "MSE_on_Train_fitted_standardized_targets",
+        "max_epochs": 50,
+        "optimizer": "Adam",
+        "provenance": [
+          "experiments_records/final_evaluation/runtime/FINAL_TRAINING_RECIPE_REGISTRY.json:PATCHTST_CANONICAL_V1",
+          "scripts/fdam_new_benchmark/stage_b/runner.py:minimum_global_validation_mse_checkpoint_loop"
+        ],
+        "recipe_id": "PATCHTST_CANONICAL_V1",
+        "scheduler": "MultiStepLR",
+        "scheduler_gamma": 0.5,
+        "scheduler_milestones": [
+          1,
+          25
+        ],
+        "scheduler_step_timing": "after_validation_each_epoch",
+        "seed": 42,
+        "train_shuffle": true,
+        "validation_selection": "MINIMUM_GLOBAL_ELEMENTWISE_VALIDATION_MSE",
+        "validation_shuffle": false,
+        "weight_decay": 0.0001
+      }
+    }
+  },
+  "parameter_count": 4519425,
+  "recipe_id": "FAS2_SAME_SCALEONLY_FDAM50_V1",
+  "seed_cell_ids": {
+    "42": "FAS2:Weather:L336:H720:ScaleOnly:S42",
+    "123": "FAS2:Weather:L336:H720:ScaleOnly:S123",
+    "999": "FAS2:Weather:L336:H720:ScaleOnly:S999"
+  },
+  "seeds": [
+    42,
+    123,
+    999
+  ],
+  "source_evidence": {
+    "experiments_records/fdam_scale_only_coverage_extension_v2/DATA_BINDING.json": "991ce7298f3c316a83521aef7cf80e79e43cbb0c059f64846e01c3b51000a3cf",
+    "experiments_records/fdam_scale_only_coverage_extension_v2/MATRIX_9.json": "5c2287e49619d3f30591f1b2f11342d42a1aeecc18a4222db7a00015efda8530",
+    "experiments_records/fdam_scale_only_coverage_extension_v2/PROTOCOL_9.json": "4a31ea4dc054f2984f2da06cc747ffd70b661bac10eb31691f1a55eb9c1cf57d"
+  },
+  "training": {
+    "amp": false,
+    "backend": {
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": false,
+      "matmul_allow_tf32": false
+    },
+    "batch_size": 64,
+    "clip": 5.0,
+    "drop_last": false,
+    "epochs": 50,
+    "num_workers": 0,
+    "rng_policy": "advancing_global",
+    "validation_selection": "first_strict_minimum_global_elementwise_mse"
+  }
+}

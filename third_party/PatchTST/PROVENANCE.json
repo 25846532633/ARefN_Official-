@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/yuqinie98/PatchTST",
+  "revision": "204c21efe0b39603ad6e2ca640ef5896646ab1a9",
+  "license": "Apache-2.0",
+  "files": {
+    "arefn_patchtst/_vendor/patchtst/models/PatchTST.py": {
+      "upstream_path": "PatchTST_supervised/models/PatchTST.py",
+      "upstream_sha256": "49d8bb865e1226d6338842f4b33c4bc6992cefb048dc2a4a5a8c410ca708586b",
+      "candidate_sha256": "a58c5492b327788000a20e3e999497943ed6e3d241fee8eb12a9969617b08b3c",
+      "change": "Imported into an isolated Python package using package-relative imports."
+    },
+    "arefn_patchtst/_vendor/patchtst/layers/PatchTST_backbone.py": {
+      "upstream_path": "PatchTST_supervised/layers/PatchTST_backbone.py",
+      "upstream_sha256": "df67173153787c2356bdfb6491159cd754332ef7382986efe879e1fbea8ebf26",
+      "candidate_sha256": "982380029255b17ac2b1a75d20c913136877375ee58e60bbcb8151f6a28b432b",
+      "change": "Made the local import relative and explicitly scoped the vendored subset to the official revin=False path. Forecast computations on that path are unchanged."
+    },
+    "arefn_patchtst/_vendor/patchtst/layers/PatchTST_layers.py": {
+      "upstream_path": "PatchTST_supervised/layers/PatchTST_layers.py",
+      "upstream_sha256": "21c06c70a90c60ee2a269b5c600c702834dea22cdfd72915e6b0f8b4a28db3f6",
+      "candidate_sha256": "21c06c70a90c60ee2a269b5c600c702834dea22cdfd72915e6b0f8b4a28db3f6",
+      "change": "Byte-for-byte copy"
+    },
+    "third_party/PatchTST/LICENSE": {
+      "upstream_path": "LICENSE",
+      "upstream_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "candidate_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "change": "Byte-for-byte copy"
+    }
+  },
+  "scope": "Official supervised model and layers. No APT package or RevIN implementation is vendored."
+}

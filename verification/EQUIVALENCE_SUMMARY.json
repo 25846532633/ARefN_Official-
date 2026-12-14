@@ -1,0 +1,37 @@
+{
+  "status": "PASS_SYNTHETIC",
+  "comparator_historical_release": "cdfd83ca36e1e5a6cfd8e457469622d8350ea413",
+  "history_never_loaded_from_data": true,
+  "training_scope": "Three synthetic Adam updates per selected case; no paper Train/Validation/Test execution",
+  "official_patchtst_revision": "204c21efe0b39603ad6e2ca640ef5896646ab1a9",
+  "initialization_cpu_bitwise": {
+    "main_cases": 21,
+    "ablation_cells": 237,
+    "total": 258,
+    "scope": "Ordered parameter metadata, state_dict values and post-construction PyTorch CPU RNG"
+  },
+  "cpu": {
+    "eval_case_count": 21,
+    "optimization_case_count": 17,
+    "steps_per_optimization_case": 3,
+    "prediction_components_gradients_and_updates": "BITWISE_EQUAL",
+    "cross_strict_load_from_historical_and_back": "BITWISE_EQUAL"
+  },
+  "gpu": {
+    "device": "NVIDIA RTX A6000",
+    "torch": "2.8.0+cu128",
+    "eval_case_count": 21,
+    "optimization_case_count": 17,
+    "steps_per_optimization_case": 3,
+    "training_tensors_checked": 16638,
+    "training_tensors_bitwise_equal": 16638,
+    "max_absolute_difference": 0.0,
+    "atol": 2e-06,
+    "rtol": 2e-05,
+    "synthetic_historical_state_dict_load": "STRICT_BITWISE_EQUAL",
+    "peak_allocated_mib": 321.53955078125,
+    "peak_reserved_mib": 416.0,
+    "backend_limit": "Strict CUDA determinism rejects adaptive_avg_pool2d_backward_cuda in both versions. The tested CUDA run used warn_only=True. Exact agreement is observed, not guaranteed across runs or devices."
+  },
+  "dropout_and_batchnorm": "Nonzero-to-zero Dropout activations in train mode, identical eval predictions with different RNG seeds, and matching training running statistics and BatchNorm counters"
+}

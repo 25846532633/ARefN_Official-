@@ -1,0 +1,150 @@
+{
+  "data": {
+    "alignment": {
+      "aligned_channel_count": 5,
+      "aligned_end": "2015-02-28 23:30:00",
+      "aligned_length": 230736,
+      "aligned_start": "2002-01-01 00:00:00",
+      "source_sha256": "73af0efd30a102d63b7e4ae2972ced64d4172eba20cfd4614016a8c83a748c7f",
+      "status": "PASS"
+    },
+    "channels": 5,
+    "family": "new_benchmark",
+    "registry": {
+      "dataset_id": "AED",
+      "formal_source_file": "datasets/australian_electricity_demand_dataset/australian_electricity_demand_dataset.tsf",
+      "formal_source_sha256": "73af0efd30a102d63b7e4ae2972ced64d4172eba20cfd4614016a8c83a748c7f",
+      "frequency": "30min"
+    },
+    "total": 230736,
+    "train_end": 161515,
+    "val_end": 184588
+  },
+  "dataset": "AED",
+  "horizon": 336,
+  "lookback": 336,
+  "model": "V3_LOW_SHARED_PATCHTST",
+  "native_dataset": "AED",
+  "optimizer_protocol": {
+    "recipe_id": "FDAM_STAGEB_RECIPE_V1",
+    "recipe_status": "FROZEN",
+    "source_recipe": "G100_R20_P10",
+    "training_recipes": {
+      "FDAM": {
+        "G": 0.0001,
+        "P": 1.0,
+        "R": 2.0,
+        "batch_size": 64,
+        "drop_last": false,
+        "early_stopping": false,
+        "gradient_clip_max_norm": 5.0,
+        "loss": "MSE_on_Train_fitted_standardized_targets",
+        "max_epochs": 50,
+        "optimizer": "Adam",
+        "parameter_groups": {
+          "gate": {
+            "lr": 0.0001,
+            "lr_formula": "G",
+            "module_prefix": "gate."
+          },
+          "patchtst": {
+            "lr": 0.0001,
+            "lr_formula": "G*P",
+            "module_prefix": "patchtst."
+          },
+          "remaining": {
+            "lr": 0.0001,
+            "lr_formula": "G",
+            "module_prefix": "all_remaining_trainable"
+          },
+          "residual": {
+            "lr": 0.0002,
+            "lr_formula": "G*R",
+            "module_prefix": "residual_branch."
+          }
+        },
+        "provenance": [
+          "USER_DECISION_2026-10-10:G100_R20_P10",
+          "experiments_records/fdam_v2_low_input_comparison/v3_stage2d_full_factorial_dataset_specific_singlegpu_v1_20261004/protocol/STAGE2D_PROTOCOL.json",
+          "experiments_records/fdam_v2_low_input_comparison/v3_stage2d_full_factorial_dataset_specific_singlegpu_v1_20261004/code/parameter_groups.py",
+          "experiments_records/fdam_v2_low_input_comparison/optimization_bs_lr_sweep_v1_20260926/code/run_cell.py"
+        ],
+        "recipe_id": "FDAM_STAGEB_RECIPE_V1",
+        "scheduler": "MultiStepLR",
+        "scheduler_gamma": 0.5,
+        "scheduler_milestones": [
+          1,
+          25
+        ],
+        "scheduler_step_timing": "after_validation_each_epoch",
+        "seed": 42,
+        "source_recipe": "G100_R20_P10",
+        "train_shuffle": true,
+        "validation_selection": "MINIMUM_GLOBAL_ELEMENTWISE_VALIDATION_MSE",
+        "validation_shuffle": false,
+        "weight_decay": 0.0001
+      },
+      "PatchTST": {
+        "batch_size": 64,
+        "drop_last": false,
+        "early_stopping": false,
+        "gradient_clip_max_norm": 5.0,
+        "learning_rate": 0.0003,
+        "loss": "MSE_on_Train_fitted_standardized_targets",
+        "max_epochs": 50,
+        "optimizer": "Adam",
+        "provenance": [
+          "experiments_records/final_evaluation/runtime/FINAL_TRAINING_RECIPE_REGISTRY.json:PATCHTST_CANONICAL_V1",
+          "scripts/fdam_new_benchmark/stage_b/runner.py:minimum_global_validation_mse_checkpoint_loop"
+        ],
+        "recipe_id": "PATCHTST_CANONICAL_V1",
+        "scheduler": "MultiStepLR",
+        "scheduler_gamma": 0.5,
+        "scheduler_milestones": [
+          1,
+          25
+        ],
+        "scheduler_step_timing": "after_validation_each_epoch",
+        "seed": 42,
+        "train_shuffle": true,
+        "validation_selection": "MINIMUM_GLOBAL_ELEMENTWISE_VALIDATION_MSE",
+        "validation_shuffle": false,
+        "weight_decay": 0.0001
+      }
+    }
+  },
+  "parameter_count": 2325249,
+  "recipe_id": "FAS1_SHARED_FDAM50_V1",
+  "seed_cell_ids": {
+    "42": "FAS1:AED:L336:H336:ScaleOnly:S42",
+    "123": "FAS1:AED:L336:H336:ScaleOnly:S123",
+    "999": "FAS1:AED:L336:H336:ScaleOnly:S999"
+  },
+  "seeds": [
+    42,
+    123,
+    999
+  ],
+  "source_evidence": {
+    "experiments_records/fdam_scale_only_exploratory_v1/DATA_BINDING.json": "e12cd2bf7c5e1ad92deaa5f2b01b6796cf20575ef6b108398ec61a1e4e3cb633",
+    "experiments_records/fdam_scale_only_exploratory_v1/MATRIX_21.json": "53b765982c1e84c36a4baa217aa7ee8cc92116b22e1d0d6595cc2ba649a86287",
+    "experiments_records/fdam_scale_only_exploratory_v1/PROTOCOL_21.json": "7fe18883b6672b20464d6264bd1f0c18c52dc8e08909834729c9b190d0157b79",
+    "experiments_records/new_benchmark_stage_a_20261008/audit_outputs/AED_alignment.json": "3e43d522ee928daf9ead110b0b16320776ab88bdf9f40ffb318b7ef5f93d337c"
+  },
+  "training": {
+    "amp": false,
+    "backend": {
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": false,
+      "matmul_allow_tf32": false
+    },
+    "batch_size": 64,
+    "clip": 5.0,
+    "drop_last": false,
+    "epochs": 50,
+    "num_workers": 0,
+    "rng_policy": "torch_manual_seed_and_loader_seed_plus_zero_based_epoch",
+    "validation_selection": "first_strict_minimum_global_elementwise_mse"
+  }
+}

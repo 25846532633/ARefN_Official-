@@ -1,0 +1,1092 @@
+{
+  "frequency": {
+    "binding": {
+      "path": "research_notes/experiment_analyse/final_fdam_residual_frequency_v1/INPUT_BINDING.json",
+      "sha256": "620867517f3bf80cf182094eac8ade2ce7e98f097f4d07627a7b74d22c9957a1"
+    },
+    "cases": [
+      {
+        "best": {
+          "batches": 356,
+          "elements": 38199840,
+          "epoch": 45,
+          "mae": 0.2505009951755524,
+          "mse": 0.14780007934097367
+        },
+        "channels": 5,
+        "checkpoint": "experiments_records/fdam_scale_only_exploratory_v1/runtime/cells/FAS1:AED:L336:H336:ScaleOnly:S42/best.pt",
+        "checkpoint_sha256": "f0950f2b6522335470bfb95e692f52012239d6f4451b9ee1a6bf7c57bcc0a7dc",
+        "dataset": "AED",
+        "freeze": "experiments_records/fdam_scale_only_exploratory_v1/runtime/cells/FAS1:AED:L336:H336:ScaleOnly:S42/FREEZE.json",
+        "freeze_sha256": "4e29654aa2746a1a9acd4f0b8d5ed9b070b7e1ac98f02704b06f2956eeffdd6c",
+        "horizon": 336,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 2325249,
+            "backbone": "SharedPatchTST",
+            "candidate": "ScaleOnly",
+            "candidate_name": "FDAM-ScaleOnly",
+            "channels": 5,
+            "data_split_binding_sha256": "6165648413bea09447b07b8bea7bbda8a29c9353e8d32a07aa3dea1df52754c8",
+            "data_version_sha256": "73af0efd30a102d63b7e4ae2972ced64d4172eba20cfd4614016a8c83a748c7f",
+            "dataset": "AED",
+            "horizon": 336,
+            "logical_cell_id": "FAS1:AED:L336:H336:ScaleOnly:S42",
+            "lookback": 336,
+            "recipe_id": "FAS1_SHARED_FDAM50_V1",
+            "seed": 42
+          },
+          "data_binding_sha256": "e12cd2bf7c5e1ad92deaa5f2b01b6796cf20575ef6b108398ec61a1e4e3cb633",
+          "protocol_sha256": "7fe18883b6672b20464d6264bd1f0c18c52dc8e08909834729c9b190d0157b79",
+          "source_binding_sha256": "a99f6c1290a3fbcc1936d6cd466a48c60c8241b5975b49a3187d1c7e442fe655"
+        },
+        "manifest": "experiments_records/fdam_scale_only_exploratory_v1/runtime/cells/FAS1:AED:L336:H336:ScaleOnly:S42/manifest.json",
+        "manifest_sha256": "1cb67aa6cf917acd7efe01eeb99b441166e3ee24d3fa8d4759517aad369961ab",
+        "role": "FDAM",
+        "seed": 42
+      },
+      {
+        "best": {
+          "batches": 356,
+          "elements": 38199840,
+          "epoch": 40,
+          "mae": 0.2533659071286563,
+          "mse": 0.15104761135281117
+        },
+        "channels": 5,
+        "checkpoint": "experiments_records/fdam_scale_only_exploratory_v1/runtime/cells/FAS1:AED:L336:H336:ScaleOnly:S123/best.pt",
+        "checkpoint_sha256": "5faaf86a8f775d5767ca426334b1ae4ed854af3e29414075d867cda2a7ffeb00",
+        "dataset": "AED",
+        "freeze": "experiments_records/fdam_scale_only_exploratory_v1/runtime/cells/FAS1:AED:L336:H336:ScaleOnly:S123/FREEZE.json",
+        "freeze_sha256": "123618643e69a55a7121875d26787d832b2ae99fef86e8c431bc85d73de8ce8a",
+        "horizon": 336,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 2325249,
+            "backbone": "SharedPatchTST",
+            "candidate": "ScaleOnly",
+            "candidate_name": "FDAM-ScaleOnly",
+            "channels": 5,
+            "data_split_binding_sha256": "6165648413bea09447b07b8bea7bbda8a29c9353e8d32a07aa3dea1df52754c8",
+            "data_version_sha256": "73af0efd30a102d63b7e4ae2972ced64d4172eba20cfd4614016a8c83a748c7f",
+            "dataset": "AED",
+            "horizon": 336,
+            "logical_cell_id": "FAS1:AED:L336:H336:ScaleOnly:S123",
+            "lookback": 336,
+            "recipe_id": "FAS1_SHARED_FDAM50_V1",
+            "seed": 123
+          },
+          "data_binding_sha256": "e12cd2bf7c5e1ad92deaa5f2b01b6796cf20575ef6b108398ec61a1e4e3cb633",
+          "protocol_sha256": "7fe18883b6672b20464d6264bd1f0c18c52dc8e08909834729c9b190d0157b79",
+          "source_binding_sha256": "a99f6c1290a3fbcc1936d6cd466a48c60c8241b5975b49a3187d1c7e442fe655"
+        },
+        "manifest": "experiments_records/fdam_scale_only_exploratory_v1/runtime/cells/FAS1:AED:L336:H336:ScaleOnly:S123/manifest.json",
+        "manifest_sha256": "489b0e2cdbbaa9f2d1bb1bad91896c9d997b3e9e3526e2b1b879c1e5e0d4bb76",
+        "role": "FDAM",
+        "seed": 123
+      },
+      {
+        "best": {
+          "batches": 356,
+          "elements": 38199840,
+          "epoch": 49,
+          "mae": 0.25336022201557323,
+          "mse": 0.14983629710070653
+        },
+        "channels": 5,
+        "checkpoint": "experiments_records/fdam_scale_only_exploratory_v1/runtime/cells/FAS1:AED:L336:H336:ScaleOnly:S999/best.pt",
+        "checkpoint_sha256": "b61ed56bdb915ab0ae1c3f52ae9a19a006d449de651bf896f15a28023c8e2ba6",
+        "dataset": "AED",
+        "freeze": "experiments_records/fdam_scale_only_exploratory_v1/runtime/cells/FAS1:AED:L336:H336:ScaleOnly:S999/FREEZE.json",
+        "freeze_sha256": "fdaa6fc9af10551833d3c53ecd850cdf432986abecd3f59d2df0198c44c57577",
+        "horizon": 336,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 2325249,
+            "backbone": "SharedPatchTST",
+            "candidate": "ScaleOnly",
+            "candidate_name": "FDAM-ScaleOnly",
+            "channels": 5,
+            "data_split_binding_sha256": "6165648413bea09447b07b8bea7bbda8a29c9353e8d32a07aa3dea1df52754c8",
+            "data_version_sha256": "73af0efd30a102d63b7e4ae2972ced64d4172eba20cfd4614016a8c83a748c7f",
+            "dataset": "AED",
+            "horizon": 336,
+            "logical_cell_id": "FAS1:AED:L336:H336:ScaleOnly:S999",
+            "lookback": 336,
+            "recipe_id": "FAS1_SHARED_FDAM50_V1",
+            "seed": 999
+          },
+          "data_binding_sha256": "e12cd2bf7c5e1ad92deaa5f2b01b6796cf20575ef6b108398ec61a1e4e3cb633",
+          "protocol_sha256": "7fe18883b6672b20464d6264bd1f0c18c52dc8e08909834729c9b190d0157b79",
+          "source_binding_sha256": "a99f6c1290a3fbcc1936d6cd466a48c60c8241b5975b49a3187d1c7e442fe655"
+        },
+        "manifest": "experiments_records/fdam_scale_only_exploratory_v1/runtime/cells/FAS1:AED:L336:H336:ScaleOnly:S999/manifest.json",
+        "manifest_sha256": "18b6d397efcefc3f4f113b1039db9e1b20755de09da597bcc044bf02087e550d",
+        "role": "FDAM",
+        "seed": 999
+      },
+      {
+        "best": {
+          "batches": 356,
+          "elements": 38199840,
+          "epoch": 29,
+          "mae": 0.2519511601198992,
+          "mse": 0.1473342194367513
+        },
+        "channels": 5,
+        "checkpoint": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:AED:L336:H336:NoResidual_S1:S42/best.pt",
+        "checkpoint_sha256": "375b208ea906d8f36d20827993ebddd938489fb987c40a799259ae612c377ba3",
+        "dataset": "AED",
+        "freeze": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:AED:L336:H336:NoResidual_S1:S42/FREEZE.json",
+        "freeze_sha256": "2183033630d88ae39a2f610222e53bab846d194c61e278353f7278af14579725",
+        "horizon": 336,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 2212017,
+            "batch": "uniform-residual",
+            "channels": 5,
+            "data_split_binding_sha256": "6165648413bea09447b07b8bea7bbda8a29c9353e8d32a07aa3dea1df52754c8",
+            "data_version_sha256": "73af0efd30a102d63b7e4ae2972ced64d4172eba20cfd4614016a8c83a748c7f",
+            "dataset": "AED",
+            "horizon": 336,
+            "logical_cell_id": "FFSAP0V1:AED:L336:H336:NoResidual_S1:S42",
+            "lookback": 336,
+            "model_spec_sha256": "0380e44f2ba9b308caef3d1f22932ae4df5de84e81e9dd1e1eb5945a9df5120a",
+            "recipe_id": "FDAM_FINAL_SCALE_P0_NoResidual_S1_V1",
+            "seed": 42,
+            "variant": "NoResidual_S1"
+          },
+          "data_binding_sha256": "a47c3336965b2b8080f475d90e439f0f7dbcc8568aadeed0b08198142bdf79d3",
+          "dataset_binding_sha256": "6165648413bea09447b07b8bea7bbda8a29c9353e8d32a07aa3dea1df52754c8",
+          "protocol_sha256": "13e621dc6d11e3d3287f4aa7dbf3446adc85fae97a6dc40b7080c671dc176fc1",
+          "recipe_sha256": "4136a9887e92b21dac181d303e627428988a6a1127be1bbeae3202df9b7e3239",
+          "source_binding_sha256": "c66bd29d8913cd5b3beddcfd88ea358484cc1561433f8aad76a78457a02c1e09"
+        },
+        "manifest": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:AED:L336:H336:NoResidual_S1:S42/manifest.json",
+        "manifest_sha256": "6643a0aa685def47db21119dce58a02c1a59f3ea931cc672d9c367876dad7e61",
+        "role": "NoResidual",
+        "seed": 42
+      },
+      {
+        "best": {
+          "batches": 356,
+          "elements": 38199840,
+          "epoch": 38,
+          "mae": 0.2526193532997291,
+          "mse": 0.1478998060655326
+        },
+        "channels": 5,
+        "checkpoint": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:AED:L336:H336:NoResidual_S1:S123/best.pt",
+        "checkpoint_sha256": "133654fd037a7cf39633d6510a7624d75f786f996b3ab4f95317a2b879582ba9",
+        "dataset": "AED",
+        "freeze": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:AED:L336:H336:NoResidual_S1:S123/FREEZE.json",
+        "freeze_sha256": "26b1908ddb0d84ec54abee0199b9458e0cd93bdee7391c67b9acdf818f72bcbf",
+        "horizon": 336,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 2212017,
+            "batch": "uniform-residual",
+            "channels": 5,
+            "data_split_binding_sha256": "6165648413bea09447b07b8bea7bbda8a29c9353e8d32a07aa3dea1df52754c8",
+            "data_version_sha256": "73af0efd30a102d63b7e4ae2972ced64d4172eba20cfd4614016a8c83a748c7f",
+            "dataset": "AED",
+            "horizon": 336,
+            "logical_cell_id": "FFSAP0V1:AED:L336:H336:NoResidual_S1:S123",
+            "lookback": 336,
+            "model_spec_sha256": "0380e44f2ba9b308caef3d1f22932ae4df5de84e81e9dd1e1eb5945a9df5120a",
+            "recipe_id": "FDAM_FINAL_SCALE_P0_NoResidual_S1_V1",
+            "seed": 123,
+            "variant": "NoResidual_S1"
+          },
+          "data_binding_sha256": "a47c3336965b2b8080f475d90e439f0f7dbcc8568aadeed0b08198142bdf79d3",
+          "dataset_binding_sha256": "6165648413bea09447b07b8bea7bbda8a29c9353e8d32a07aa3dea1df52754c8",
+          "protocol_sha256": "13e621dc6d11e3d3287f4aa7dbf3446adc85fae97a6dc40b7080c671dc176fc1",
+          "recipe_sha256": "4136a9887e92b21dac181d303e627428988a6a1127be1bbeae3202df9b7e3239",
+          "source_binding_sha256": "c66bd29d8913cd5b3beddcfd88ea358484cc1561433f8aad76a78457a02c1e09"
+        },
+        "manifest": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:AED:L336:H336:NoResidual_S1:S123/manifest.json",
+        "manifest_sha256": "57821d149ae6a2ad9bdcc474d2ef9637f827e456c97b8f327b8c398a72ad3517",
+        "role": "NoResidual",
+        "seed": 123
+      },
+      {
+        "best": {
+          "batches": 356,
+          "elements": 38199840,
+          "epoch": 49,
+          "mae": 0.25193464975338004,
+          "mse": 0.1487224199910599
+        },
+        "channels": 5,
+        "checkpoint": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:AED:L336:H336:NoResidual_S1:S999/best.pt",
+        "checkpoint_sha256": "d4852a0b7f16a73acc620ea3c7058c0e77aecb82ef804cc61f6fef7887a69d83",
+        "dataset": "AED",
+        "freeze": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:AED:L336:H336:NoResidual_S1:S999/FREEZE.json",
+        "freeze_sha256": "dbc67216b63d0620ad091ad499074b66aaa2e06eb37004237aaf4da9881bebba",
+        "horizon": 336,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 2212017,
+            "batch": "uniform-residual",
+            "channels": 5,
+            "data_split_binding_sha256": "6165648413bea09447b07b8bea7bbda8a29c9353e8d32a07aa3dea1df52754c8",
+            "data_version_sha256": "73af0efd30a102d63b7e4ae2972ced64d4172eba20cfd4614016a8c83a748c7f",
+            "dataset": "AED",
+            "horizon": 336,
+            "logical_cell_id": "FFSAP0V1:AED:L336:H336:NoResidual_S1:S999",
+            "lookback": 336,
+            "model_spec_sha256": "0380e44f2ba9b308caef3d1f22932ae4df5de84e81e9dd1e1eb5945a9df5120a",
+            "recipe_id": "FDAM_FINAL_SCALE_P0_NoResidual_S1_V1",
+            "seed": 999,
+            "variant": "NoResidual_S1"
+          },
+          "data_binding_sha256": "a47c3336965b2b8080f475d90e439f0f7dbcc8568aadeed0b08198142bdf79d3",
+          "dataset_binding_sha256": "6165648413bea09447b07b8bea7bbda8a29c9353e8d32a07aa3dea1df52754c8",
+          "protocol_sha256": "13e621dc6d11e3d3287f4aa7dbf3446adc85fae97a6dc40b7080c671dc176fc1",
+          "recipe_sha256": "4136a9887e92b21dac181d303e627428988a6a1127be1bbeae3202df9b7e3239",
+          "source_binding_sha256": "c66bd29d8913cd5b3beddcfd88ea358484cc1561433f8aad76a78457a02c1e09"
+        },
+        "manifest": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:AED:L336:H336:NoResidual_S1:S999/manifest.json",
+        "manifest_sha256": "72742fbda9a2a3293b78349cc26f75951f0c11a0ae96dc8adb92f15fc11fda9d",
+        "role": "NoResidual",
+        "seed": 999
+      },
+      {
+        "best": {
+          "batches": 72,
+          "elements": 68796000,
+          "epoch": 10,
+          "mae": 0.43210135127769056,
+          "mse": 0.6040465982533505
+        },
+        "channels": 21,
+        "checkpoint": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:Weather:L336:H720:ScaleOnly:S42/best.pt",
+        "checkpoint_sha256": "b1bdf6bee7e7e65930ef9f000e271f21506a61a19c5be67934bc5d4af8cb1516",
+        "dataset": "Weather",
+        "freeze": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:Weather:L336:H720:ScaleOnly:S42/FREEZE.json",
+        "freeze_sha256": "38daa20fc02d2f935e181e612ccc234783948c9d9bffc35479070486e79b2ed8",
+        "horizon": 720,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 4519425,
+            "backbone": "SharedPatchTST",
+            "candidate": "ScaleOnly",
+            "candidate_name": "FDAM-ScaleOnly",
+            "channels": 21,
+            "data_split_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+            "data_version_sha256": "47e909a5b898edaf46c0aeae36d30b1a7eb2eaf64b3973a78b29cb3911cd4c55",
+            "dataset": "Weather",
+            "horizon": 720,
+            "logical_cell_id": "FAS2:Weather:L336:H720:ScaleOnly:S42",
+            "lookback": 336,
+            "recipe_id": "FAS2_SAME_SCALEONLY_FDAM50_V1",
+            "seed": 42
+          },
+          "data_binding_sha256": "991ce7298f3c316a83521aef7cf80e79e43cbb0c059f64846e01c3b51000a3cf",
+          "protocol_sha256": "4a31ea4dc054f2984f2da06cc747ffd70b661bac10eb31691f1a55eb9c1cf57d",
+          "source_binding_sha256": "c81d0d4fcd7aa17caec26dcb74bcef075515a0aff10f552debf0548bb1510b90"
+        },
+        "manifest": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:Weather:L336:H720:ScaleOnly:S42/manifest.json",
+        "manifest_sha256": "f84bc9519fb7b2012ca4358be8b7baa63da54741cbc862860720b4986de98c0e",
+        "role": "FDAM",
+        "seed": 42
+      },
+      {
+        "best": {
+          "batches": 72,
+          "elements": 68796000,
+          "epoch": 48,
+          "mae": 0.4274760559071385,
+          "mse": 0.6035415775217673
+        },
+        "channels": 21,
+        "checkpoint": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:Weather:L336:H720:ScaleOnly:S123/best.pt",
+        "checkpoint_sha256": "197789c97b856d568725bc263104dafd70fe88a3ce598cc5ff61aeba7b23fcef",
+        "dataset": "Weather",
+        "freeze": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:Weather:L336:H720:ScaleOnly:S123/FREEZE.json",
+        "freeze_sha256": "49e4ec2c9670b5fc991d36486a4a880c8cad25684c72ace4599d4a8002f2fb58",
+        "horizon": 720,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 4519425,
+            "backbone": "SharedPatchTST",
+            "candidate": "ScaleOnly",
+            "candidate_name": "FDAM-ScaleOnly",
+            "channels": 21,
+            "data_split_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+            "data_version_sha256": "47e909a5b898edaf46c0aeae36d30b1a7eb2eaf64b3973a78b29cb3911cd4c55",
+            "dataset": "Weather",
+            "horizon": 720,
+            "logical_cell_id": "FAS2:Weather:L336:H720:ScaleOnly:S123",
+            "lookback": 336,
+            "recipe_id": "FAS2_SAME_SCALEONLY_FDAM50_V1",
+            "seed": 123
+          },
+          "data_binding_sha256": "991ce7298f3c316a83521aef7cf80e79e43cbb0c059f64846e01c3b51000a3cf",
+          "protocol_sha256": "4a31ea4dc054f2984f2da06cc747ffd70b661bac10eb31691f1a55eb9c1cf57d",
+          "source_binding_sha256": "c81d0d4fcd7aa17caec26dcb74bcef075515a0aff10f552debf0548bb1510b90"
+        },
+        "manifest": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:Weather:L336:H720:ScaleOnly:S123/manifest.json",
+        "manifest_sha256": "de784c53c02bc338a7667b69a9597b9607f01d4266ffa80ddae6049c00717e13",
+        "role": "FDAM",
+        "seed": 123
+      },
+      {
+        "best": {
+          "batches": 72,
+          "elements": 68796000,
+          "epoch": 20,
+          "mae": 0.42954196450715704,
+          "mse": 0.6051025006223109
+        },
+        "channels": 21,
+        "checkpoint": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:Weather:L336:H720:ScaleOnly:S999/best.pt",
+        "checkpoint_sha256": "33a1d2076bfb570063b47235b6bf7f30feba9b62a766179e2287b67e47c41912",
+        "dataset": "Weather",
+        "freeze": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:Weather:L336:H720:ScaleOnly:S999/FREEZE.json",
+        "freeze_sha256": "117a02fbf6972e476675ac44c410e1e5ce8afb1faf8a80269d61fe9dcec9fa2f",
+        "horizon": 720,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 4519425,
+            "backbone": "SharedPatchTST",
+            "candidate": "ScaleOnly",
+            "candidate_name": "FDAM-ScaleOnly",
+            "channels": 21,
+            "data_split_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+            "data_version_sha256": "47e909a5b898edaf46c0aeae36d30b1a7eb2eaf64b3973a78b29cb3911cd4c55",
+            "dataset": "Weather",
+            "horizon": 720,
+            "logical_cell_id": "FAS2:Weather:L336:H720:ScaleOnly:S999",
+            "lookback": 336,
+            "recipe_id": "FAS2_SAME_SCALEONLY_FDAM50_V1",
+            "seed": 999
+          },
+          "data_binding_sha256": "991ce7298f3c316a83521aef7cf80e79e43cbb0c059f64846e01c3b51000a3cf",
+          "protocol_sha256": "4a31ea4dc054f2984f2da06cc747ffd70b661bac10eb31691f1a55eb9c1cf57d",
+          "source_binding_sha256": "c81d0d4fcd7aa17caec26dcb74bcef075515a0aff10f552debf0548bb1510b90"
+        },
+        "manifest": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:Weather:L336:H720:ScaleOnly:S999/manifest.json",
+        "manifest_sha256": "5c3ef8561e58b379159ac69f7fcdbd35d4d5f88adfccaf95908ae54e3a168ccb",
+        "role": "FDAM",
+        "seed": 999
+      },
+      {
+        "best": {
+          "batches": 72,
+          "elements": 68796000,
+          "epoch": 19,
+          "mae": 0.42766115268556676,
+          "mse": 0.6040035849876809
+        },
+        "channels": 21,
+        "checkpoint": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:Weather:L336:H720:NoResidual_S1:S42/best.pt",
+        "checkpoint_sha256": "51e3886653043acc0069974fc8fe430b1a8c89b34f5894733fe3ff5df2f76173",
+        "dataset": "Weather",
+        "freeze": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:Weather:L336:H720:NoResidual_S1:S42/FREEZE.json",
+        "freeze_sha256": "7067f9174a2fccde756a07f3a8cc85d1c89a0e1b6df1f2d798a3ad9142d22f90",
+        "horizon": 720,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 4276785,
+            "batch": "uniform-residual",
+            "channels": 21,
+            "data_split_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+            "data_version_sha256": "47e909a5b898edaf46c0aeae36d30b1a7eb2eaf64b3973a78b29cb3911cd4c55",
+            "dataset": "Weather",
+            "horizon": 720,
+            "logical_cell_id": "FFSAP0V1:Weather:L336:H720:NoResidual_S1:S42",
+            "lookback": 336,
+            "model_spec_sha256": "ab033a5daaacfc1bafdc8524baa03429b842f233199b28f572d5b1bc3807e78a",
+            "recipe_id": "FDAM_FINAL_SCALE_P0_NoResidual_S1_V1",
+            "seed": 42,
+            "variant": "NoResidual_S1"
+          },
+          "data_binding_sha256": "a47c3336965b2b8080f475d90e439f0f7dbcc8568aadeed0b08198142bdf79d3",
+          "dataset_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+          "protocol_sha256": "13e621dc6d11e3d3287f4aa7dbf3446adc85fae97a6dc40b7080c671dc176fc1",
+          "recipe_sha256": "4136a9887e92b21dac181d303e627428988a6a1127be1bbeae3202df9b7e3239",
+          "source_binding_sha256": "c66bd29d8913cd5b3beddcfd88ea358484cc1561433f8aad76a78457a02c1e09"
+        },
+        "manifest": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:Weather:L336:H720:NoResidual_S1:S42/manifest.json",
+        "manifest_sha256": "249a6df7a5f71ca5318c15e7c30f0abd1e8ba497e7788dbe6ff0dfc2f0fdfe22",
+        "role": "NoResidual",
+        "seed": 42
+      },
+      {
+        "best": {
+          "batches": 72,
+          "elements": 68796000,
+          "epoch": 48,
+          "mae": 0.4257261350019442,
+          "mse": 0.6032143734964606
+        },
+        "channels": 21,
+        "checkpoint": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:Weather:L336:H720:NoResidual_S1:S123/best.pt",
+        "checkpoint_sha256": "2640ae61ac1aecd35e16961fceb16984b2de0ccff32f954f0ecb016766e91fdc",
+        "dataset": "Weather",
+        "freeze": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:Weather:L336:H720:NoResidual_S1:S123/FREEZE.json",
+        "freeze_sha256": "594188af8cd8f831791b32e5f6cd51be47cd0a7edead4a5fb120afdfa38f98b5",
+        "horizon": 720,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 4276785,
+            "batch": "uniform-residual",
+            "channels": 21,
+            "data_split_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+            "data_version_sha256": "47e909a5b898edaf46c0aeae36d30b1a7eb2eaf64b3973a78b29cb3911cd4c55",
+            "dataset": "Weather",
+            "horizon": 720,
+            "logical_cell_id": "FFSAP0V1:Weather:L336:H720:NoResidual_S1:S123",
+            "lookback": 336,
+            "model_spec_sha256": "ab033a5daaacfc1bafdc8524baa03429b842f233199b28f572d5b1bc3807e78a",
+            "recipe_id": "FDAM_FINAL_SCALE_P0_NoResidual_S1_V1",
+            "seed": 123,
+            "variant": "NoResidual_S1"
+          },
+          "data_binding_sha256": "a47c3336965b2b8080f475d90e439f0f7dbcc8568aadeed0b08198142bdf79d3",
+          "dataset_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+          "protocol_sha256": "13e621dc6d11e3d3287f4aa7dbf3446adc85fae97a6dc40b7080c671dc176fc1",
+          "recipe_sha256": "4136a9887e92b21dac181d303e627428988a6a1127be1bbeae3202df9b7e3239",
+          "source_binding_sha256": "c66bd29d8913cd5b3beddcfd88ea358484cc1561433f8aad76a78457a02c1e09"
+        },
+        "manifest": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:Weather:L336:H720:NoResidual_S1:S123/manifest.json",
+        "manifest_sha256": "a89364d35bffd8f7740d4f77eed4d9e50ca3dcea356bd5ec5e8783cb1af03647",
+        "role": "NoResidual",
+        "seed": 123
+      },
+      {
+        "best": {
+          "batches": 72,
+          "elements": 68796000,
+          "epoch": 20,
+          "mae": 0.4271143716000022,
+          "mse": 0.6044739935370516
+        },
+        "channels": 21,
+        "checkpoint": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:Weather:L336:H720:NoResidual_S1:S999/best.pt",
+        "checkpoint_sha256": "e4e00559ef2e23882f49684297c3413093b43d12d19bbd0445a4d16f922ebcdf",
+        "dataset": "Weather",
+        "freeze": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:Weather:L336:H720:NoResidual_S1:S999/FREEZE.json",
+        "freeze_sha256": "7c586ea3785923b47d34f6fd4f955604747b34166085cb1194afccf257d23d64",
+        "horizon": 720,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 4276785,
+            "batch": "uniform-residual",
+            "channels": 21,
+            "data_split_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+            "data_version_sha256": "47e909a5b898edaf46c0aeae36d30b1a7eb2eaf64b3973a78b29cb3911cd4c55",
+            "dataset": "Weather",
+            "horizon": 720,
+            "logical_cell_id": "FFSAP0V1:Weather:L336:H720:NoResidual_S1:S999",
+            "lookback": 336,
+            "model_spec_sha256": "ab033a5daaacfc1bafdc8524baa03429b842f233199b28f572d5b1bc3807e78a",
+            "recipe_id": "FDAM_FINAL_SCALE_P0_NoResidual_S1_V1",
+            "seed": 999,
+            "variant": "NoResidual_S1"
+          },
+          "data_binding_sha256": "a47c3336965b2b8080f475d90e439f0f7dbcc8568aadeed0b08198142bdf79d3",
+          "dataset_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+          "protocol_sha256": "13e621dc6d11e3d3287f4aa7dbf3446adc85fae97a6dc40b7080c671dc176fc1",
+          "recipe_sha256": "4136a9887e92b21dac181d303e627428988a6a1127be1bbeae3202df9b7e3239",
+          "source_binding_sha256": "c66bd29d8913cd5b3beddcfd88ea358484cc1561433f8aad76a78457a02c1e09"
+        },
+        "manifest": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:Weather:L336:H720:NoResidual_S1:S999/manifest.json",
+        "manifest_sha256": "a2b90d4c07e974deea939e4e9230f41c95ec699d22dcaaa79f50c48038e556ef",
+        "role": "NoResidual",
+        "seed": 999
+      }
+    ],
+    "protocol": {
+      "path": "research_notes/experiment_analyse/final_fdam_residual_frequency_v1/PROTOCOL.json",
+      "sha256": "5c51d7fc771192815361a6a0824a168a46cf422bc9fe4fac724862716fb44ae1"
+    }
+  },
+  "p1": {
+    "archived_caches": {
+      "KDD18": {
+        "binding": "a559c57f3e62a2cbab0eecc8f3eaa538670287d6652642cea75c0ff0848ee4a8",
+        "directory": "research_notes/experiment_analyse/final_fdam_gate_condition_v1/runtime/KDD18_20261105T091938.339849Z_1518019",
+        "sha256": {
+          "Learned_SAE_S123.npy": "fd346f2c0ebc4eb21c86568b0065068ea14794c19c55ac0a19af946a36c59a73",
+          "Learned_SAE_S42.npy": "97262d5fccf704edb5e5ef3d0381fe823ac6223438a4ba4fa61843f564752e48",
+          "Learned_SAE_S999.npy": "dad5ed78dc1bd6c8d22c87ef27c2ee0b2c76cfee3fc29c474aa24779c6a136fb",
+          "Learned_SSE_S123.npy": "42750169f2367dd63f3937d79677f3c888e656bed40271bf20ed48a359f793c7",
+          "Learned_SSE_S42.npy": "9633a975d678012a85058e0e615f3ed13baf9a6b308ddc398baba1a0ea44d92e",
+          "Learned_SSE_S999.npy": "3d8b3560b4bfd23d52cf5c6a167048afb5c764a939ecd379ea487eaa57cfc2b6",
+          "SHUFFLED_ORIGIN_PERMUTATION.npy": "efe17a101d756a0d1a1502819e5275e9b32bcb1545b2646c49a20be834ab3bc3",
+          "Shuffled_SAE_S123.npy": "233a3c96e258ab2ce5e3635b692d0c46c581de7c5d0454402e80c279f1444080",
+          "Shuffled_SAE_S42.npy": "071bc93ac2f0ef6c8f82f17bee5703482207fac6b5985e0eb31bb5116148355b",
+          "Shuffled_SAE_S999.npy": "95d0dca7f68a4765f646afe411045d87e3e84601e7f9eefab7d92e4ba47d0185",
+          "Shuffled_SSE_S123.npy": "09123db1df85b8949dfb6ab155b6a3f36040c2839bd8a5ce84d7e04a7959bcf1",
+          "Shuffled_SSE_S42.npy": "667ccd86f346bd70372c88a75a74281ff713eb89154f5b797eda7f3e853076f9",
+          "Shuffled_SSE_S999.npy": "3a558aa58ec55ae11175136727d43f664c7dd1d857a978ee86d05cfcbdc3d6b0",
+          "StaticChannel_SAE_S123.npy": "0ccec0d5dc00bc6c52a214709e2af912ef3633bd22ed0aaea245345f383e3380",
+          "StaticChannel_SAE_S42.npy": "6c72ae85fc67abe897a04010082143be1ee7e976e960963561e052764deabd37",
+          "StaticChannel_SAE_S999.npy": "cc08b3234c39f370e78904f15b809b5bb67877a14ece66a87bfa9aebbb9f5753",
+          "StaticChannel_SSE_S123.npy": "89ab3a84ceadf407cfb3313662b09a4d3f4d85cc65bea9d5b678aa0b0dd3145e",
+          "StaticChannel_SSE_S42.npy": "32177400087e220f7fdeb34a20d44c70e14a73f2fe6dbee6708d6ddae4446387",
+          "StaticChannel_SSE_S999.npy": "5723b523dc4e182919688fd775559e83f90bf86bce974f0251cd90fa7045348e",
+          "TRAIN_AVERAGE_S123.npy": "26ebadd3e49acac68142bf3ade2d7269d906194856c54d017680da5140a0691f",
+          "TRAIN_AVERAGE_S42.npy": "f21de8ca00a55fcbe2642fa8ed4fd3ce198335cd9af4dd853a247e211eff3adf",
+          "TRAIN_AVERAGE_S999.npy": "939b16f431f974f3c5cef34e85e5004d6f85e14b45634ec3d900ed8af696509c",
+          "TRAIN_FEATURES.npy": "91dee204771e6e5685632a3c280aaaf3e2812cb403b29e811d5bd9eb2940b3f0",
+          "TRAIN_GATE_S123.npy": "57ccc6e0257b9c372543751a7767000a5da9f22c04328994a1675b01470f612d",
+          "TRAIN_GATE_S42.npy": "fd07c32e3d215215a06cb6e0c626e646436d022764839f3adfe18e18e1c0a08e",
+          "TRAIN_GATE_S999.npy": "f0b27a8ef176e5a9e7018757d265f01658f9eb1cd436eb9511a65cf71b416ce3",
+          "TRAIN_ORIGINS.npy": "42ef235a674ee35d73ea593245457750f579720deb0ae5243372a94a763d1068",
+          "TRAIN_QUANTILE_THRESHOLDS.npy": "fa3b65aef0018c93d68adcef8030497844e22cd88abd67d95498a22f2278faa0",
+          "TrainAverage_SAE_S123.npy": "e96871665bd54040eba40a1e199dd95a95f7390bb6dec8e583fbbab0bbfb4f23",
+          "TrainAverage_SAE_S42.npy": "7dfe5aafe2b7e78e4ed15a54c7fce7456707c167892cf823ff505223f61ef0c3",
+          "TrainAverage_SAE_S999.npy": "0fc7b044693917732804ec06fa54597c076d3fd7c2d5633dccf60f74cdccbfe4",
+          "TrainAverage_SSE_S123.npy": "95357c76f3ea38b288bb0a2fc530b94b0a077f655fa75f496525cc7b00b70c91",
+          "TrainAverage_SSE_S42.npy": "04de14da70d98d4c4cc0a7bdd9276a1324225ac6657df84735051e4d7a2b75cf",
+          "TrainAverage_SSE_S999.npy": "84706d2138d3d67e711cb549a4e4bdcfdc78e45671d94d5e96a9b3b4439c074b",
+          "Uniform_SAE_S123.npy": "f87da2c280019441005fdd5c04a6bb978eb622014f9e8031610d8d5705c7aba3",
+          "Uniform_SAE_S42.npy": "73e605cfe3620a7809b46a3e2f3eada746c97cb937f2327f8432a8bae9f68a96",
+          "Uniform_SAE_S999.npy": "d95f739c4c6a41d6abe2dd9434cd7eef2ad60f84899935d8892e298713d29a86",
+          "Uniform_SSE_S123.npy": "61950f41abb49d755fad695ac3295814feab8a333439241436e5533f85115d49",
+          "Uniform_SSE_S42.npy": "444b1bdd19db645779f845e3cac8425100e6ef4895b183781cef274a10a6146d",
+          "Uniform_SSE_S999.npy": "bbadd7caeb40aa6ede88cbcaf2db8203fefe2a347cd295baa6e00d53da551117",
+          "VALIDATION_FEATURES.npy": "09bec2c49dc85411f786962c87426f2f78377f22c2ead428301a585264e3ef62",
+          "VALIDATION_GATE_S123.npy": "4b2fc638ab6410ccb8b5bd0c5c16cd418c0a20c5267968a91a052d000cfefb8d",
+          "VALIDATION_GATE_S42.npy": "a7e0a4293c178de11c642be7b4fdecc922dbd3268b49573ec9e44037cc32bd12",
+          "VALIDATION_GATE_S999.npy": "66fdf83ca85fc9df85c9349498a48f99e05289c666cc5060fe51e9c4337ff8c1",
+          "VALIDATION_ORIGINS.npy": "093b0fdc8797dc3740fa31da5dd8ffef8fa355071fe87c0cf8dad275832fd5b7",
+          "VALIDATION_STRATA.npy": "2f5c501b3088dc1993bee0549b0d06730b2e6e8b96c7a1cc92cb3c236c92d881"
+        }
+      },
+      "Weather": {
+        "binding": "70c1d567370fc1d07fbf3c288ee3f763e5f5f522e5e12e7fb11f93a248dddc8b",
+        "directory": "research_notes/experiment_analyse/final_fdam_gate_condition_v1/runtime/Weather_20261105T075510.905891Z_1427527",
+        "sha256": {
+          "Learned_SAE_S123.npy": "7511247b30c8daf26c6eda8a3606c397b869debd5067ce913bdee8c1ecd7e075",
+          "Learned_SAE_S42.npy": "f1008781cd490af0d3237982021547d5962b072c16753146bca3b98952b8d08f",
+          "Learned_SAE_S999.npy": "8fe48abd71444afc5490d83566b4cb0ecaa58d86600aea5f7896bef56b0508ac",
+          "Learned_SSE_S123.npy": "3cddca9eff814124d0536a576725d90d71e29f7df097ba8e8c217b4a3ac6e6b4",
+          "Learned_SSE_S42.npy": "e527b660ac608cfcd1665f725c9f4dacd42b558bec220c66d76771150f697b02",
+          "Learned_SSE_S999.npy": "46999bc0a83e49534522f001b0d2e6b4c391c39b7987582a79f1273a693a966a",
+          "SHUFFLED_ORIGIN_PERMUTATION.npy": "000c6c32ff9cc1ebdecc3a89304b58c07f8a9db4c8f9404cd3b7f515bff7a6ea",
+          "Shuffled_SAE_S123.npy": "c833b45fdd136265ca42d0794992297c0a20ebc6cd373ba7b0f4475339007d81",
+          "Shuffled_SAE_S42.npy": "291614a2407c60164e5e603093e51e5a898d37e4415de800ee918b5ab8dc8137",
+          "Shuffled_SAE_S999.npy": "e3238701127bd52a1f073f86d7dc7314a241bf1d1b44f47ac1476848b6536f02",
+          "Shuffled_SSE_S123.npy": "ef179b7400c4da736c02b789da8a2d491b691296bb91b4689a4e6aecfbd1e23f",
+          "Shuffled_SSE_S42.npy": "605f416b9454fd02b2759e5e6c33c6aa82deb41203211ac0dd67e3129011931f",
+          "Shuffled_SSE_S999.npy": "b15d9bd0d3dbfec1df522de4a95b0b2001b9fd6a52b04957a0f24ead4c13b85c",
+          "StaticChannel_SAE_S123.npy": "d84f9bdbc6cf91e0f21d238e0c10830269374503dc4a005bedf0983e4d483d48",
+          "StaticChannel_SAE_S42.npy": "afc7598fa2bba0caf9da466617e182c7e22dfb80790f78a7888568d102de1674",
+          "StaticChannel_SAE_S999.npy": "74e623b847e8a487e8cc01c593d6a8a030dc56cfd4af62a8cba33b9e0c928b70",
+          "StaticChannel_SSE_S123.npy": "ea62300542db25fee52a09b24175a72729bdbb06803029552c90df2343f799a2",
+          "StaticChannel_SSE_S42.npy": "e2faef38755cf18fabc8fd6ebf476eb72ea9e67041020ea0b3da6579148e5257",
+          "StaticChannel_SSE_S999.npy": "a549f49c42f1481f43e1f0467af3a979fdaeeac4dcb7e2263fce4814f3e9d4be",
+          "TRAIN_AVERAGE_S123.npy": "651da6d1406815c301b65023f1974fbf90f6ffa6819b76b010284a22212e80c3",
+          "TRAIN_AVERAGE_S42.npy": "4733522a0b85d9af95b96d0131da33bbbaccdb7ae30ad340900f549b906f152c",
+          "TRAIN_AVERAGE_S999.npy": "1837ec4b7be5baf630d9831d1dbf822d53cf50640ef5b871feb2a51c40fd132d",
+          "TRAIN_FEATURES.npy": "3b8a64bf935c13371661a44bc6b586c4b6e293e00d0d1f3ea9a5ea41e15b5459",
+          "TRAIN_GATE_S123.npy": "40ac988a8404596b41280976207ee43febd51bca779e654de287f7a13b918759",
+          "TRAIN_GATE_S42.npy": "78b3d9050be6480542dbf782d2620a83a3ee4aacbd1893b03cb1e2a9c185e292",
+          "TRAIN_GATE_S999.npy": "0c2fd2b98f20e952950c6e12e426fedc2a0162ec4191cd14dcc401cf39913854",
+          "TRAIN_ORIGINS.npy": "b5d2360a908b45de9f8003a1740ed4fc9db9a859b1a86c21bd776b5aaba6a80c",
+          "TRAIN_QUANTILE_THRESHOLDS.npy": "275741fe6ee8ae280d3b6b0197a6ebcf33d526932be2048cf1041a36aba4850e",
+          "TrainAverage_SAE_S123.npy": "5cabe77acd20a03221cc6257657b4273394d492d5501812c9025e761cd78673a",
+          "TrainAverage_SAE_S42.npy": "880d2f810e18643268e35011e91501660748fa90b74228aa9a06f7784b5b088f",
+          "TrainAverage_SAE_S999.npy": "3ca9656fb3fb1d60ae21c14749213095f116b96b1852dc8e6cdec13497f850ce",
+          "TrainAverage_SSE_S123.npy": "f27e503acb0363284442842d63ece55f2167f9a782df299a2f8c1323c1a8a34f",
+          "TrainAverage_SSE_S42.npy": "12a0622534474fe6f12158aeb986d8266f0acd7d38b4f5b5ee309927fa0454d8",
+          "TrainAverage_SSE_S999.npy": "bf2ad8264b9c97169fca00bfa5cd273352d90a67fe1ebef9f49487816a76f926",
+          "Uniform_SAE_S123.npy": "12b33360f5a8180af48c5ee1f989da884d5801a0ce8361f99e21e041b94fd6a1",
+          "Uniform_SAE_S42.npy": "740114c0f8c6556d4be2663bcb7850177de5e4d13480cdeea1f9229dea7efdd5",
+          "Uniform_SAE_S999.npy": "cb7a1017f325cf93d34531511918464c31cf22cf17ed707dc6f3877c75f7e7bf",
+          "Uniform_SSE_S123.npy": "a698ed88113c13323ae20cf6ff6cb0f7e149e3cf73d0e0268b7e250e728c9e9e",
+          "Uniform_SSE_S42.npy": "d4cb977454891ee2c0c6bcbbf3bd1b329c1c70e07cc988c935d86550fec4f75a",
+          "Uniform_SSE_S999.npy": "003ed3fd8c7f94c3ee651578dcd6a0e6240af47e32457f3042e7a8cd4c06a350",
+          "VALIDATION_FEATURES.npy": "4b14519c85419dcf9cb068d248ce474a91f674a7cfc978ff0aed6f4c310578ad",
+          "VALIDATION_GATE_S123.npy": "ac0068816a3cbd062cbca842292be0f17e9e4643a2fccff8933782b62d079b3b",
+          "VALIDATION_GATE_S42.npy": "7d788858bd6c518d959bd73c9a879346c0f2d1e5e26c3fc20acc036e50c25db6",
+          "VALIDATION_GATE_S999.npy": "830f3a92a139d076d7191be49590f96122c14960c81c6eb8c4c964cdae3f7daf",
+          "VALIDATION_ORIGINS.npy": "6a9a9fb72b775f9b532b6bb2f7579db3af40733cb290d6b4f0788625fa3c308d",
+          "VALIDATION_STRATA.npy": "8d3b0e6d6a0c256530f019db90fa2bba2a0567d3bab15ddad855f6d5d3e61cd6"
+        }
+      }
+    },
+    "binding": {
+      "path": "research_notes/experiment_analyse/final_fdam_gate_condition_v1/INPUT_BINDING.json",
+      "sha256": "ad61104a7c4a256d3e2c83544cc6e33abaf0c9459e076161ea8ae9dfb085687b"
+    },
+    "cases": [
+      {
+        "best": {
+          "batches": 72,
+          "elements": 68796000,
+          "epoch": 10,
+          "mae": 0.43210135127769056,
+          "mse": 0.6040465982533505
+        },
+        "channels": 21,
+        "checkpoint": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:Weather:L336:H720:ScaleOnly:S42/best.pt",
+        "checkpoint_sha256": "b1bdf6bee7e7e65930ef9f000e271f21506a61a19c5be67934bc5d4af8cb1516",
+        "dataset": "Weather",
+        "horizon": 720,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 4519425,
+            "backbone": "SharedPatchTST",
+            "candidate": "ScaleOnly",
+            "candidate_name": "FDAM-ScaleOnly",
+            "channels": 21,
+            "data_split_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+            "data_version_sha256": "47e909a5b898edaf46c0aeae36d30b1a7eb2eaf64b3973a78b29cb3911cd4c55",
+            "dataset": "Weather",
+            "horizon": 720,
+            "logical_cell_id": "FAS2:Weather:L336:H720:ScaleOnly:S42",
+            "lookback": 336,
+            "recipe_id": "FAS2_SAME_SCALEONLY_FDAM50_V1",
+            "seed": 42
+          },
+          "data_binding_sha256": "991ce7298f3c316a83521aef7cf80e79e43cbb0c059f64846e01c3b51000a3cf",
+          "protocol_sha256": "4a31ea4dc054f2984f2da06cc747ffd70b661bac10eb31691f1a55eb9c1cf57d",
+          "source_binding_sha256": "c81d0d4fcd7aa17caec26dcb74bcef075515a0aff10f552debf0548bb1510b90"
+        },
+        "logical_cell_id": "FAS2:Weather:L336:H720:ScaleOnly:S42",
+        "model": "FDAM",
+        "parameter_count": 4519425,
+        "seed": 42
+      },
+      {
+        "best": {
+          "batches": 72,
+          "elements": 68796000,
+          "epoch": 48,
+          "mae": 0.4274760559071385,
+          "mse": 0.6035415775217673
+        },
+        "channels": 21,
+        "checkpoint": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:Weather:L336:H720:ScaleOnly:S123/best.pt",
+        "checkpoint_sha256": "197789c97b856d568725bc263104dafd70fe88a3ce598cc5ff61aeba7b23fcef",
+        "dataset": "Weather",
+        "horizon": 720,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 4519425,
+            "backbone": "SharedPatchTST",
+            "candidate": "ScaleOnly",
+            "candidate_name": "FDAM-ScaleOnly",
+            "channels": 21,
+            "data_split_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+            "data_version_sha256": "47e909a5b898edaf46c0aeae36d30b1a7eb2eaf64b3973a78b29cb3911cd4c55",
+            "dataset": "Weather",
+            "horizon": 720,
+            "logical_cell_id": "FAS2:Weather:L336:H720:ScaleOnly:S123",
+            "lookback": 336,
+            "recipe_id": "FAS2_SAME_SCALEONLY_FDAM50_V1",
+            "seed": 123
+          },
+          "data_binding_sha256": "991ce7298f3c316a83521aef7cf80e79e43cbb0c059f64846e01c3b51000a3cf",
+          "protocol_sha256": "4a31ea4dc054f2984f2da06cc747ffd70b661bac10eb31691f1a55eb9c1cf57d",
+          "source_binding_sha256": "c81d0d4fcd7aa17caec26dcb74bcef075515a0aff10f552debf0548bb1510b90"
+        },
+        "logical_cell_id": "FAS2:Weather:L336:H720:ScaleOnly:S123",
+        "model": "FDAM",
+        "parameter_count": 4519425,
+        "seed": 123
+      },
+      {
+        "best": {
+          "batches": 72,
+          "elements": 68796000,
+          "epoch": 20,
+          "mae": 0.42954196450715704,
+          "mse": 0.6051025006223109
+        },
+        "channels": 21,
+        "checkpoint": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:Weather:L336:H720:ScaleOnly:S999/best.pt",
+        "checkpoint_sha256": "33a1d2076bfb570063b47235b6bf7f30feba9b62a766179e2287b67e47c41912",
+        "dataset": "Weather",
+        "horizon": 720,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 4519425,
+            "backbone": "SharedPatchTST",
+            "candidate": "ScaleOnly",
+            "candidate_name": "FDAM-ScaleOnly",
+            "channels": 21,
+            "data_split_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+            "data_version_sha256": "47e909a5b898edaf46c0aeae36d30b1a7eb2eaf64b3973a78b29cb3911cd4c55",
+            "dataset": "Weather",
+            "horizon": 720,
+            "logical_cell_id": "FAS2:Weather:L336:H720:ScaleOnly:S999",
+            "lookback": 336,
+            "recipe_id": "FAS2_SAME_SCALEONLY_FDAM50_V1",
+            "seed": 999
+          },
+          "data_binding_sha256": "991ce7298f3c316a83521aef7cf80e79e43cbb0c059f64846e01c3b51000a3cf",
+          "protocol_sha256": "4a31ea4dc054f2984f2da06cc747ffd70b661bac10eb31691f1a55eb9c1cf57d",
+          "source_binding_sha256": "c81d0d4fcd7aa17caec26dcb74bcef075515a0aff10f552debf0548bb1510b90"
+        },
+        "logical_cell_id": "FAS2:Weather:L336:H720:ScaleOnly:S999",
+        "model": "FDAM",
+        "parameter_count": 4519425,
+        "seed": 999
+      },
+      {
+        "best": {
+          "batches": 72,
+          "elements": 68796000,
+          "epoch": 47,
+          "mae": 0.4374196981042684,
+          "mse": 0.6158703364725965
+        },
+        "channels": 21,
+        "checkpoint": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:Weather:L336:H720:StaticChannel_S1:S42/best.pt",
+        "checkpoint_sha256": "45377dfce0a4b7ab2770e15fc3a21bca29cbb84c69140db4503af732c6245448",
+        "dataset": "Weather",
+        "horizon": 720,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 4519201,
+            "batch": "reference-controls",
+            "channels": 21,
+            "data_split_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+            "data_version_sha256": "47e909a5b898edaf46c0aeae36d30b1a7eb2eaf64b3973a78b29cb3911cd4c55",
+            "dataset": "Weather",
+            "horizon": 720,
+            "logical_cell_id": "FFSAP0V1:Weather:L336:H720:StaticChannel_S1:S42",
+            "lookback": 336,
+            "model_spec_sha256": "13d0da871db31212cfd69a18246b137282f7631502c67b8024d7ac640802f686",
+            "recipe_id": "FDAM_FINAL_SCALE_P0_StaticChannel_S1_V1",
+            "seed": 42,
+            "variant": "StaticChannel_S1"
+          },
+          "data_binding_sha256": "a47c3336965b2b8080f475d90e439f0f7dbcc8568aadeed0b08198142bdf79d3",
+          "dataset_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+          "protocol_sha256": "13e621dc6d11e3d3287f4aa7dbf3446adc85fae97a6dc40b7080c671dc176fc1",
+          "recipe_sha256": "4136a9887e92b21dac181d303e627428988a6a1127be1bbeae3202df9b7e3239",
+          "source_binding_sha256": "c66bd29d8913cd5b3beddcfd88ea358484cc1561433f8aad76a78457a02c1e09"
+        },
+        "logical_cell_id": "FFSAP0V1:Weather:L336:H720:StaticChannel_S1:S42",
+        "model": "StaticChannel",
+        "parameter_count": 4519201,
+        "seed": 42
+      },
+      {
+        "best": {
+          "batches": 72,
+          "elements": 68796000,
+          "epoch": 50,
+          "mae": 0.4387971648060934,
+          "mse": 0.614696685615352
+        },
+        "channels": 21,
+        "checkpoint": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:Weather:L336:H720:StaticChannel_S1:S123/best.pt",
+        "checkpoint_sha256": "2efb00e0e1d9638512180f45fe9483a5dbad88e22a23d55d737f1ba85556bb41",
+        "dataset": "Weather",
+        "horizon": 720,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 4519201,
+            "batch": "reference-controls",
+            "channels": 21,
+            "data_split_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+            "data_version_sha256": "47e909a5b898edaf46c0aeae36d30b1a7eb2eaf64b3973a78b29cb3911cd4c55",
+            "dataset": "Weather",
+            "horizon": 720,
+            "logical_cell_id": "FFSAP0V1:Weather:L336:H720:StaticChannel_S1:S123",
+            "lookback": 336,
+            "model_spec_sha256": "13d0da871db31212cfd69a18246b137282f7631502c67b8024d7ac640802f686",
+            "recipe_id": "FDAM_FINAL_SCALE_P0_StaticChannel_S1_V1",
+            "seed": 123,
+            "variant": "StaticChannel_S1"
+          },
+          "data_binding_sha256": "a47c3336965b2b8080f475d90e439f0f7dbcc8568aadeed0b08198142bdf79d3",
+          "dataset_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+          "protocol_sha256": "13e621dc6d11e3d3287f4aa7dbf3446adc85fae97a6dc40b7080c671dc176fc1",
+          "recipe_sha256": "4136a9887e92b21dac181d303e627428988a6a1127be1bbeae3202df9b7e3239",
+          "source_binding_sha256": "c66bd29d8913cd5b3beddcfd88ea358484cc1561433f8aad76a78457a02c1e09"
+        },
+        "logical_cell_id": "FFSAP0V1:Weather:L336:H720:StaticChannel_S1:S123",
+        "model": "StaticChannel",
+        "parameter_count": 4519201,
+        "seed": 123
+      },
+      {
+        "best": {
+          "batches": 72,
+          "elements": 68796000,
+          "epoch": 42,
+          "mae": 0.4359188468556493,
+          "mse": 0.6099002433371853
+        },
+        "channels": 21,
+        "checkpoint": "experiments_records/fdam_final_scale_ablation_p0_v1/runtime/cells/FFSAP0V1:Weather:L336:H720:StaticChannel_S1:S999/best.pt",
+        "checkpoint_sha256": "60d140043dee91ae2615215814e4d7167e4948e148579bd84e83a281d1f501b6",
+        "dataset": "Weather",
+        "horizon": 720,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 4519201,
+            "batch": "reference-controls",
+            "channels": 21,
+            "data_split_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+            "data_version_sha256": "47e909a5b898edaf46c0aeae36d30b1a7eb2eaf64b3973a78b29cb3911cd4c55",
+            "dataset": "Weather",
+            "horizon": 720,
+            "logical_cell_id": "FFSAP0V1:Weather:L336:H720:StaticChannel_S1:S999",
+            "lookback": 336,
+            "model_spec_sha256": "13d0da871db31212cfd69a18246b137282f7631502c67b8024d7ac640802f686",
+            "recipe_id": "FDAM_FINAL_SCALE_P0_StaticChannel_S1_V1",
+            "seed": 999,
+            "variant": "StaticChannel_S1"
+          },
+          "data_binding_sha256": "a47c3336965b2b8080f475d90e439f0f7dbcc8568aadeed0b08198142bdf79d3",
+          "dataset_binding_sha256": "c97e12154667103b0cb6e3fd183457f1a93671a97e948b88b15ed58bffec72db",
+          "protocol_sha256": "13e621dc6d11e3d3287f4aa7dbf3446adc85fae97a6dc40b7080c671dc176fc1",
+          "recipe_sha256": "4136a9887e92b21dac181d303e627428988a6a1127be1bbeae3202df9b7e3239",
+          "source_binding_sha256": "c66bd29d8913cd5b3beddcfd88ea358484cc1561433f8aad76a78457a02c1e09"
+        },
+        "logical_cell_id": "FFSAP0V1:Weather:L336:H720:StaticChannel_S1:S999",
+        "model": "StaticChannel",
+        "parameter_count": 4519201,
+        "seed": 999
+      },
+      {
+        "best": {
+          "batches": 13,
+          "elements": 35471520,
+          "epoch": 50,
+          "mae": 0.657555249605881,
+          "mse": 0.9560225719464517
+        },
+        "channels": 270,
+        "checkpoint": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:KDD18:L336:H168:ScaleOnly:S42/best.pt",
+        "checkpoint_sha256": "557ff7d04e4e9019bff79fff7a533b7c5a873ad0124e13f14a7f0d1868caecd6",
+        "dataset": "KDD18",
+        "horizon": 168,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 1365297,
+            "backbone": "SharedPatchTST",
+            "candidate": "ScaleOnly",
+            "candidate_name": "FDAM-ScaleOnly",
+            "channels": 270,
+            "data_split_binding_sha256": "f3712ab984470ba575a3b3299db68432613a9cbd8302aaac0f1b45570e7cdbc5",
+            "data_version_sha256": "4485e9fae7371b6e1b4272460fdfe847c4807cb98464ee41fdd4571303c4b515",
+            "dataset": "KDD18",
+            "horizon": 168,
+            "logical_cell_id": "FAS2:KDD18:L336:H168:ScaleOnly:S42",
+            "lookback": 336,
+            "recipe_id": "FAS2_SAME_SCALEONLY_FDAM50_V1",
+            "seed": 42
+          },
+          "data_binding_sha256": "991ce7298f3c316a83521aef7cf80e79e43cbb0c059f64846e01c3b51000a3cf",
+          "protocol_sha256": "4a31ea4dc054f2984f2da06cc747ffd70b661bac10eb31691f1a55eb9c1cf57d",
+          "source_binding_sha256": "c81d0d4fcd7aa17caec26dcb74bcef075515a0aff10f552debf0548bb1510b90"
+        },
+        "logical_cell_id": "FAS2:KDD18:L336:H168:ScaleOnly:S42",
+        "model": "FDAM",
+        "parameter_count": 1365297,
+        "seed": 42
+      },
+      {
+        "best": {
+          "batches": 13,
+          "elements": 35471520,
+          "epoch": 49,
+          "mae": 0.657143620078869,
+          "mse": 0.9520042884051769
+        },
+        "channels": 270,
+        "checkpoint": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:KDD18:L336:H168:ScaleOnly:S123/best.pt",
+        "checkpoint_sha256": "acf1a91d2da21d195b99845cd40262187eaa5b1406cc4ea2b4c538b99ebc5e4b",
+        "dataset": "KDD18",
+        "horizon": 168,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 1365297,
+            "backbone": "SharedPatchTST",
+            "candidate": "ScaleOnly",
+            "candidate_name": "FDAM-ScaleOnly",
+            "channels": 270,
+            "data_split_binding_sha256": "f3712ab984470ba575a3b3299db68432613a9cbd8302aaac0f1b45570e7cdbc5",
+            "data_version_sha256": "4485e9fae7371b6e1b4272460fdfe847c4807cb98464ee41fdd4571303c4b515",
+            "dataset": "KDD18",
+            "horizon": 168,
+            "logical_cell_id": "FAS2:KDD18:L336:H168:ScaleOnly:S123",
+            "lookback": 336,
+            "recipe_id": "FAS2_SAME_SCALEONLY_FDAM50_V1",
+            "seed": 123
+          },
+          "data_binding_sha256": "991ce7298f3c316a83521aef7cf80e79e43cbb0c059f64846e01c3b51000a3cf",
+          "protocol_sha256": "4a31ea4dc054f2984f2da06cc747ffd70b661bac10eb31691f1a55eb9c1cf57d",
+          "source_binding_sha256": "c81d0d4fcd7aa17caec26dcb74bcef075515a0aff10f552debf0548bb1510b90"
+        },
+        "logical_cell_id": "FAS2:KDD18:L336:H168:ScaleOnly:S123",
+        "model": "FDAM",
+        "parameter_count": 1365297,
+        "seed": 123
+      },
+      {
+        "best": {
+          "batches": 13,
+          "elements": 35471520,
+          "epoch": 17,
+          "mae": 0.6559486561331457,
+          "mse": 0.9515566960479844
+        },
+        "channels": 270,
+        "checkpoint": "experiments_records/fdam_scale_only_coverage_extension_v2/runtime/cells/FAS2:KDD18:L336:H168:ScaleOnly:S999/best.pt",
+        "checkpoint_sha256": "2c0e464babeec13b2dd3566ca5ab64d0c99f77cecbf406fc10d82dd723cd5490",
+        "dataset": "KDD18",
+        "horizon": 168,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 1365297,
+            "backbone": "SharedPatchTST",
+            "candidate": "ScaleOnly",
+            "candidate_name": "FDAM-ScaleOnly",
+            "channels": 270,
+            "data_split_binding_sha256": "f3712ab984470ba575a3b3299db68432613a9cbd8302aaac0f1b45570e7cdbc5",
+            "data_version_sha256": "4485e9fae7371b6e1b4272460fdfe847c4807cb98464ee41fdd4571303c4b515",
+            "dataset": "KDD18",
+            "horizon": 168,
+            "logical_cell_id": "FAS2:KDD18:L336:H168:ScaleOnly:S999",
+            "lookback": 336,
+            "recipe_id": "FAS2_SAME_SCALEONLY_FDAM50_V1",
+            "seed": 999
+          },
+          "data_binding_sha256": "991ce7298f3c316a83521aef7cf80e79e43cbb0c059f64846e01c3b51000a3cf",
+          "protocol_sha256": "4a31ea4dc054f2984f2da06cc747ffd70b661bac10eb31691f1a55eb9c1cf57d",
+          "source_binding_sha256": "c81d0d4fcd7aa17caec26dcb74bcef075515a0aff10f552debf0548bb1510b90"
+        },
+        "logical_cell_id": "FAS2:KDD18:L336:H168:ScaleOnly:S999",
+        "model": "FDAM",
+        "parameter_count": 1365297,
+        "seed": 999
+      },
+      {
+        "best": {
+          "batches": 13,
+          "elements": 35471520,
+          "epoch": 48,
+          "mae": 0.6422758032359481,
+          "mse": 0.925068383205738
+        },
+        "channels": 270,
+        "checkpoint": "experiments_records/fdam_final_reference_ablation_extension_v1/runtime/cells/FFRAEV1:KDD18:L336:H168:StaticChannel_S1:S42/best.pt",
+        "checkpoint_sha256": "39436c3d5e8aede66a55cae92995e88d78822040000fbef65f915ba85165de6a",
+        "dataset": "KDD18",
+        "horizon": 168,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 1366567,
+            "batch": "KDD18",
+            "channels": 270,
+            "data_split_binding_sha256": "f3712ab984470ba575a3b3299db68432613a9cbd8302aaac0f1b45570e7cdbc5",
+            "data_version_sha256": "4485e9fae7371b6e1b4272460fdfe847c4807cb98464ee41fdd4571303c4b515",
+            "dataset": "KDD18",
+            "horizon": 168,
+            "logical_cell_id": "FFRAEV1:KDD18:L336:H168:StaticChannel_S1:S42",
+            "lookback": 336,
+            "model_spec_sha256": "a24ea8bfe3b8a894d4894033d90b08c835b5f62e272089ce2a605d32119baa66",
+            "recipe_id": "FDAM_FINAL_REFERENCE_EXTENSION_StaticChannel_S1_V1",
+            "seed": 42,
+            "variant": "StaticChannel_S1"
+          },
+          "data_binding_sha256": "53ac28526673163274072b50694043653afdd53f5c053b44f073057fba7358e6",
+          "dataset_binding_sha256": "f3712ab984470ba575a3b3299db68432613a9cbd8302aaac0f1b45570e7cdbc5",
+          "protocol_sha256": "b308ebfba237dca82fe4559df3e77b041157330a745ac175e501dee7b209784d",
+          "recipe_sha256": "4136a9887e92b21dac181d303e627428988a6a1127be1bbeae3202df9b7e3239",
+          "source_binding_sha256": "659a651bfef71ba0a7383f258bc28b009fdab2d161d8a3256d80839e243032c4"
+        },
+        "logical_cell_id": "FFRAEV1:KDD18:L336:H168:StaticChannel_S1:S42",
+        "model": "StaticChannel",
+        "parameter_count": 1366567,
+        "seed": 42
+      },
+      {
+        "best": {
+          "batches": 13,
+          "elements": 35471520,
+          "epoch": 43,
+          "mae": 0.6413610279810394,
+          "mse": 0.9216862596739581
+        },
+        "channels": 270,
+        "checkpoint": "experiments_records/fdam_final_reference_ablation_extension_v1/runtime/cells/FFRAEV1:KDD18:L336:H168:StaticChannel_S1:S123/best.pt",
+        "checkpoint_sha256": "00b100e69ffdeccc755dc3042a1f72cabc980af3e5e5e422d24ce4c3b924b9f8",
+        "dataset": "KDD18",
+        "horizon": 168,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 1366567,
+            "batch": "KDD18",
+            "channels": 270,
+            "data_split_binding_sha256": "f3712ab984470ba575a3b3299db68432613a9cbd8302aaac0f1b45570e7cdbc5",
+            "data_version_sha256": "4485e9fae7371b6e1b4272460fdfe847c4807cb98464ee41fdd4571303c4b515",
+            "dataset": "KDD18",
+            "horizon": 168,
+            "logical_cell_id": "FFRAEV1:KDD18:L336:H168:StaticChannel_S1:S123",
+            "lookback": 336,
+            "model_spec_sha256": "a24ea8bfe3b8a894d4894033d90b08c835b5f62e272089ce2a605d32119baa66",
+            "recipe_id": "FDAM_FINAL_REFERENCE_EXTENSION_StaticChannel_S1_V1",
+            "seed": 123,
+            "variant": "StaticChannel_S1"
+          },
+          "data_binding_sha256": "53ac28526673163274072b50694043653afdd53f5c053b44f073057fba7358e6",
+          "dataset_binding_sha256": "f3712ab984470ba575a3b3299db68432613a9cbd8302aaac0f1b45570e7cdbc5",
+          "protocol_sha256": "b308ebfba237dca82fe4559df3e77b041157330a745ac175e501dee7b209784d",
+          "recipe_sha256": "4136a9887e92b21dac181d303e627428988a6a1127be1bbeae3202df9b7e3239",
+          "source_binding_sha256": "659a651bfef71ba0a7383f258bc28b009fdab2d161d8a3256d80839e243032c4"
+        },
+        "logical_cell_id": "FFRAEV1:KDD18:L336:H168:StaticChannel_S1:S123",
+        "model": "StaticChannel",
+        "parameter_count": 1366567,
+        "seed": 123
+      },
+      {
+        "best": {
+          "batches": 13,
+          "elements": 35471520,
+          "epoch": 44,
+          "mae": 0.6417997840239156,
+          "mse": 0.9238761705869949
+        },
+        "channels": 270,
+        "checkpoint": "experiments_records/fdam_final_reference_ablation_extension_v1/runtime/cells/FFRAEV1:KDD18:L336:H168:StaticChannel_S1:S999/best.pt",
+        "checkpoint_sha256": "f1fcd785f2b27b9960d3d88bc06e65cfeb8c0c8f20963e4ea443b06ec99786bc",
+        "dataset": "KDD18",
+        "horizon": 168,
+        "identity": {
+          "cell": {
+            "analytic_parameter_count": 1366567,
+            "batch": "KDD18",
+            "channels": 270,
+            "data_split_binding_sha256": "f3712ab984470ba575a3b3299db68432613a9cbd8302aaac0f1b45570e7cdbc5",
+            "data_version_sha256": "4485e9fae7371b6e1b4272460fdfe847c4807cb98464ee41fdd4571303c4b515",
+            "dataset": "KDD18",
+            "horizon": 168,
+            "logical_cell_id": "FFRAEV1:KDD18:L336:H168:StaticChannel_S1:S999",
+            "lookback": 336,
+            "model_spec_sha256": "a24ea8bfe3b8a894d4894033d90b08c835b5f62e272089ce2a605d32119baa66",
+            "recipe_id": "FDAM_FINAL_REFERENCE_EXTENSION_StaticChannel_S1_V1",
+            "seed": 999,
+            "variant": "StaticChannel_S1"
+          },
+          "data_binding_sha256": "53ac28526673163274072b50694043653afdd53f5c053b44f073057fba7358e6",
+          "dataset_binding_sha256": "f3712ab984470ba575a3b3299db68432613a9cbd8302aaac0f1b45570e7cdbc5",
+          "protocol_sha256": "b308ebfba237dca82fe4559df3e77b041157330a745ac175e501dee7b209784d",
+          "recipe_sha256": "4136a9887e92b21dac181d303e627428988a6a1127be1bbeae3202df9b7e3239",
+          "source_binding_sha256": "659a651bfef71ba0a7383f258bc28b009fdab2d161d8a3256d80839e243032c4"
+        },
+        "logical_cell_id": "FFRAEV1:KDD18:L336:H168:StaticChannel_S1:S999",
+        "model": "StaticChannel",
+        "parameter_count": 1366567,
+        "seed": 999
+      }
+    ],
+    "protocol": {
+      "path": "research_notes/experiment_analyse/final_fdam_gate_condition_v1/PROTOCOL.json",
+      "sha256": "544c4205c28f81e18d0c0466f78d6223a1119643be02e49590577d0a53bdf8d5"
+    }
+  }
+}
